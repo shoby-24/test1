@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Changer</title>
+</head>
+<body>
+  <h1>Color Changer</h1>
+  <button id="colorButton">Change background color</button>
+
+  <script>
+    const colors = ["lightblue", "lightgreen", "lavender", "peachpuff"];
+    let nextColor = 0;
+
+    document.getElementById("colorButton").addEventListener("click", () => {
+      document.body.style.backgroundColor = colors[nextColor];
+      nextColor = (nextColor + 1) % colors.length;
+    });
+  </script>
+</body>
+</html>
